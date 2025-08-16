@@ -1,0 +1,51 @@
+{
+  "1234567890": {
+    "pnr": "1234567890",
+    "trainNumber": "12952",
+    "trainName": "Rajdhani Express",
+    "from": "NDLS",
+    "to": "CSTM",
+    "dateOfJourney": "2024-10-28",
+    "class": "2A",
+    "passengers": [
+      {
+        "name": "John Doe",
+        "age": 35,
+        "gender": "M",
+        "bookingStatus": "CNF",
+        "currentStatus": "CNF",
+        "coach": "A1",
+        "seat": 22
+      }
+    ]
+  },
+  "9876543210": {
+    "pnr": "9876543210",
+    "trainNumber": "22222",
+    "trainName": "Duronto Express",
+    "from": "NDLS",
+    "to": "CSTM",
+    "dateOfJourney": "2024-11-05",
+    "class": "3A",
+    "passengers": [
+      {
+        "name": "Jane Smith",
+        "age": 32,
+        "gender": "F",
+        "bookingStatus": "WL",
+        "bookingStatusPosition": 10,
+        "currentStatus": "WL",
+        "currentStatusPosition": 4
+      },
+      {
+        "name": "Peter Smith",
+        "age": 38,
+        "gender": "M",
+        "bookingStatus": "WL",
+        "bookingStatusPosition": 11,
+        "currentStatus": "WL",
+        "currentStatusPosition": 5
+      }
+    ]
+  }
+}

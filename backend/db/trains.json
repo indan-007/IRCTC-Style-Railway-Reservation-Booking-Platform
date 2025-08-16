@@ -1,0 +1,42 @@
+[
+  {
+    "trainNumber": "12952",
+    "trainName": "Rajdhani Express",
+    "route": [
+      { "stationCode": "NDLS", "stationName": "New Delhi", "time": "16:55" },
+      { "stationCode": "KOTA", "stationName": "Kota Junction", "time": "21:30" },
+      { "stationCode": "BRC", "stationName": "Vadodara Junction", "time": "03:45" },
+      { "stationCode": "CSTM", "stationName": "Mumbai CST", "time": "09:55" }
+    ],
+    "classes": [
+      { "classCode": "1A", "totalSeats": 24, "availableSeats": 10 },
+      { "classCode": "2A", "totalSeats": 48, "availableSeats": 45 },
+      { "classCode": "3A", "totalSeats": 72, "availableSeats": 122 }
+    ]
+  },
+  {
+    "trainNumber": "22222",
+    "trainName": "Duronto Express",
+    "route": [
+      { "stationCode": "NDLS", "stationName": "New Delhi", "time": "22:15" },
+      { "stationCode": "CSTM", "stationName": "Mumbai CST", "time": "15:50" }
+    ],
+    "classes": [
+      { "classCode": "1A", "totalSeats": 24, "availableSeats": 2 },
+      { "classCode": "2A", "totalSeats": 48, "availableSeats": 12, "waitlist": 12 },
+      { "classCode": "3A", "totalSeats": 72, "availableSeats": 0, "waitlist": 30 }
+    ]
+  },
+  {
+    "trainNumber": "12002",
+    "trainName": "Shatabdi Express",
+    "route": [
+      { "stationCode": "NDLS", "stationName": "New Delhi", "time": "06:00" },
+      { "stationCode": "BPL", "stationName": "Bhopal Junction", "time": "14:25" }
+    ],
+    "classes": [
+        { "classCode": "CC", "totalSeats": 120, "availableSeats": 80 },
+        { "classCode": "EC", "totalSeats": 40, "availableSeats": 15 }
+    ]
+  }
+]

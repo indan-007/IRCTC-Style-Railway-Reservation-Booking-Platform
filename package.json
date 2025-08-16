@@ -1,0 +1,28 @@
+{
+  "name": "irctc-ai-assistant",
+  "version": "1.0.0",
+  "description": "An AI-powered, enterprise-grade railway reservation and ticket booking system.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "irctc",
+    "ai",
+    "chatbot",
+    "nodejs",
+    "express",
+    "pwa"
+  ],
+  "author": "Jules - AI Software Engineer",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "tailwindcss": "^3.3.3"
+  }
+}

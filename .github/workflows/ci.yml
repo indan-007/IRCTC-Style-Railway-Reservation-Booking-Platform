@@ -1,0 +1,47 @@
+name: Node.js CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [18.x]
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    - name: Use Node.js ${{ matrix.node-version }}
+      uses: actions/setup-node@v3
+      with:
+        node-version: ${{ matrix.node-version }}
+        cache: 'npm'
+
+    - name: Install dependencies
+      run: npm install
+
+    # Placeholder for linting. To make this work, you would add a linter
+    # like ESLint and add a "lint" script to package.json.
+    # - name: Run linter
+    #   run: npm run lint
+
+    # Placeholder for tests. To make this work, you would add a test
+    # runner like Jest and a "test" script to package.json.
+    # - name: Run tests
+    #   run: npm test
+
+    - name: Verify application can start
+      run: |
+        # Start the server in the background
+        npm start &
+        # Wait for a moment to let the server initialize
+        sleep 5
+        # Check if the server is responding
+        curl -f http://localhost:3000/api/health

@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  # The Node.js application service
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: irctc-ai-app
+    restart: unless-stopped
+    env_file:
+      - .env
+    expose:
+      - "3000" # Expose port 3000 to other services in the network, but not to the host
+    networks:
+      - app-network
+
+  # Nginx service to act as a reverse proxy
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: irctc-ai-nginx
+    restart: unless-stopped
+    ports:
+      - "8080:80" # Map host port 8080 to container port 80
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro # Mount custom Nginx config
+    depends_on:
+      - app
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
